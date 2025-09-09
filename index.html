@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obafemi Awolowo University Enquiry</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <!-- Mobile sidebar overlay -->
+        <div id="sidebar-overlay" class="sidebar-overlay">
+            <div class="sidebar-overlay-content">
+                <div class="sidebar mobile-sidebar">
+                    <div class="sidebar-header">
+                        <button id="close-sidebar" class="close-sidebar-btn">
+                            <i class="fas fa-times"></i>
+                        </button>
+                        <div class="sidebar-brand">
+                            <div class="brand-icon">🎓</div>
+                            <div class="brand-text">
+                                <h1>OBAFEMI AWOLOWO UNIVERSITY</h1>
+                                <p>ENQUIRY</p>
+                            </div>
+                        </div>
+                    </div>
+                    <nav class="sidebar-nav" id="mobile-nav">
+                        <!-- Categories will be populated by JavaScript -->
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <!-- Desktop sidebar -->
+        <div class="sidebar desktop-sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-brand">
+                    <div class="brand-icon">🎓</div>
+                    <div class="brand-text">
+                        <h1>OBAFEMI AWOLOWO UNIVERSITY</h1>
+                        <p>ENQUIRY</p>
+                    </div>
+                </div>
+            </div>
+            <nav class="sidebar-nav" id="desktop-nav">
+                <!-- Categories will be populated by JavaScript -->
+            </nav>
+        </div>
+
+        <!-- Main content -->
+        <div class="main-content">
+            <!-- Mobile header -->
+            <div class="mobile-header">
+                <button id="open-sidebar" class="menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="mobile-brand">
+                    <div class="mobile-brand-icon">🎓</div>
+                    <div class="mobile-brand-text">
+                        <h1>OBAFEMI AWOLOWO UNIVERSITY</h1>
+                        <p>ENQUIRY</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content area -->
+            <div class="content-area">
+                <!-- Home view -->
+                <div id="home-view" class="view active">
+                    <div class="home-content">
+                        <div class="home-header">
+                            <div class="home-icon">🎓</div>
+                            <h1>OBAFEMI AWOLOWO UNIVERSITY</h1>
+                            <h2>ENQUIRY CENTER</h2>
+                            <p>Find answers to frequently asked questions about university life, academics, and services at OAU.</p>
+                        </div>
+                        
+                        <div class="search-container">
+                            <div class="search-input-wrapper">
+                                <i class="fas fa-search"></i>
+                                <input type="text" id="search-input" placeholder="Search help articles..." />
+                            </div>
+                        </div>
+
+                        <div class="popular-topics">
+                            <h2>Popular Topics</h2>
+                            <div class="topics-grid" id="popular-topics-grid">
+                                <!-- Popular topics will be populated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <div class="home-footer">
+                            <div class="footer-links">
+                                <div class="footer-column">
+                                    <h3>Academic Support</h3>
+                                    <ul>
+                                        <li><a href="#">Tutoring Services</a></li>
+                                        <li><a href="#">Academic Advising</a></li>
+                                        <li><a href="#">Study Resources</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-column">
+                                    <h3>Student Life</h3>
+                                    <ul>
+                                        <li><a href="#">Campus Activities</a></li>
+                                        <li><a href="#">Housing</a></li>
+                                        <li><a href="#">Dining Services</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-column">
+                                    <h3>Resources</h3>
+                                    <ul>
+                                        <li><a href="#">Hezekiah Oluwasanmi Library</a></li>
+                                        <li><a href="#">IT Services</a></li>
+                                        <li><a href="#">Career Center</a></li>
+                                    </ul>
+                                </div>
+                                <div class="footer-column">
+                                    <h3>Quick Links</h3>
+                                    <ul>
+                                        <li><a href="#">Student Portal</a></li>
+                                        <li><a href="#">Course Catalog</a></li>
+                                        <li><a href="#">Academic Calendar</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="footer-bottom">
+                                <span>© 2025 Obafemi Awolowo University Enquiry Center</span>
+                                <span>Need more help? <a href="#">Contact Support</a></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category view -->
+                <div id="category-view" class="view">
+                    <div class="category-content">
+                        <div class="category-header">
+                            <div class="category-icon-wrapper">
+                                <div class="category-icon" id="category-icon">🎓</div>
+                                <div class="category-info">
+                                    <h1 id="category-title">Category Title</h1>
+                                    <p id="category-description">Category description</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="popular-articles" class="articles-section" style="display: none;">
+                            <div class="section-title">
+                                <i class="fas fa-star"></i>
+                                <h2>Popular Articles</h2>
+                            </div>
+                            <div class="articles-list" id="popular-articles-list">
+                                <!-- Popular articles will be populated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <div id="all-articles" class="articles-section">
+                            <h2 id="articles-section-title">Articles</h2>
+                            <div class="articles-list" id="all-articles-list">
+                                <!-- All articles will be populated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <div id="no-articles" class="no-articles" style="display: none;">
+                            <i class="fas fa-file-alt"></i>
+                            <h3>No articles found</h3>
+                            <p>No articles found in this category. Try searching or browsing other categories.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article view -->
+                <div id="article-view" class="view">
+                    <div class="article-content">
+                        <button id="back-btn" class="back-btn">
+                            <i class="fas fa-arrow-left"></i>
+                            Back to articles
+                        </button>
+
+                        <div class="article-card">
+                            <div class="article-header">
+                                <div class="article-dot"></div>
+                                <div class="article-title-wrapper">
+                                    <h1 id="article-title">Article Title</h1>
+                                    <div class="article-meta">
+                                        <span>OAU Enquiry Center</span>
+                                        <span>•</span>
+                                        <span>Updated recently</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="article-body">
+                                <div id="article-answer" class="article-text">
+                                    Article content will be displayed here.
+                                </div>
+                            </div>
+
+                            <div class="article-feedback">
+                                <p>Was this article helpful?</p>
+                                <div class="feedback-buttons">
+                                    <button class="feedback-btn helpful">
+                                        <i class="fas fa-thumbs-up"></i>
+                                        Yes, helpful
+                                    </button>
+                                    <button class="feedback-btn not-helpful">
+                                        <i class="fas fa-thumbs-down"></i>
+                                        Needs improvement
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="article-resources">
+                            <div class="resource-card">
+                                <div class="resource-header">
+                                    <i class="fas fa-comments"></i>
+                                    <h3>Still need help?</h3>
+                                </div>
+                                <p>If this article didn't answer your question, you can contact our student support team at OAU.</p>
+                                <button class="contact-btn">Contact Support</button>
+                            </div>
+
+                            <div class="resource-card quick-resources">
+                                <h3>Quick OAU Resources</h3>
+                                <ul>
+                                    <li><a href="#">📞 Student Services: +234 803 XXX XXXX</a></li>
+                                    <li><a href="#">🌐 OAU Student Portal</a></li>
+                                    <li><a href="#">📧 Academic Registry</a></li>
+                                    <li><a href="#">📍 Campus Map & Directions</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
